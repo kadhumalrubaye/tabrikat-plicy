@@ -1,7 +1,7 @@
 # Content Ops Starter
-
+the title has been changed
 ![Content Ops Starter](https://assets.stackbit.com/docs/content-ops-starter-thumb.png)
-
+this is commit one
 Netlify starter that's made for customization with a flexible content model, component library, [visual editing](https://docs.netlify.com/visual-editor/overview/) and [Git Content Source](https://docs.netlify.com/create/content-sources/git/).
 
 **⚡ View demo:** [https://content-ops-starter.netlify.app/](https://content-ops-starter.netlify.app/)
@@ -14,9 +14,9 @@ Netlify starter that's made for customization with a flexible content model, com
 - [Setting Up Algolia Search](#setting-up-algolia-search)
 - [Next Steps](#next-steps)
 - [Support](#support)
-
+Deploy to Netlify is good appraoch
 ## Deploying to Netlify
-
+ this is commit 2 
 If you click "Deploy to Netlify" button, it will create a new repo for you that looks exactly like this one, and sets that repo up immediately for deployment on Netlify.
 
 [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/netlify-templates/content-ops-starter)
